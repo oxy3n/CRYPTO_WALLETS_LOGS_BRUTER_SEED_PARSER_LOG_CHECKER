@@ -18,13 +18,13 @@
 
                                                           **Price - 1000$**     
 
-**\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_**
-
-**---> dm me - @drrfree <---**
 
 
+**---> dm me - t.me/drrfree <---**
 
-**---> channel - @softs\_by\_drr  <--- THERE ARE REVIEWS! 
+
+
+**---> channel - t.me/softs_by_drr  <--- THERE ARE REVIEWS! 
 
 ---> crypto software - https://telegra.ph/Software-for-work-with-crypto--softs-by-drr-11-06 <---**
 
